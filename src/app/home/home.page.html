@@ -1,20 +1,15 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      Ionic Capacitor Only
     </ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
-
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+  <div id="container" style="text-align:center; margin-top: 40px;">
+    <strong style="font-size: 1.3em;">Welcome to your Ionic Capacitor App!</strong>
+    <p style="margin: 20px 0;">This is a demo screen. Click below to go to the next screen (Flutter).</p>
+    <ion-button expand="block" color="primary" style="margin-top: 30px;" (click)="onButtonClick()">Go to Next Screen</ion-button>
   </div>
 </ion-content>
